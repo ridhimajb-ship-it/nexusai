@@ -8,7 +8,7 @@
 | 5 | UI, knowledge bases, chat | Upload-to-answer works in browser | Verified in Edge |
 | 6 | 54-question evaluation, analytics | A real run is stored and charted | Verified locally |
 | 7 | Security, tests, optimisation | Local regression and profiling | Verified locally with documented release gates |
-| 8 | Finalisation and publication | Clean install, tests, privacy review | Verified locally, hosting deferred |
+| 8 | Finalisation and publication | Clean install, tests, privacy review | Published and verified, application stays local |
 
 MVP: phases 2-5 with one workspace per user, PDF/TXT first.
 
@@ -75,9 +75,11 @@ Final browser rerun passed all three regular tests in 2.1 minutes and the separa
 
 ## Phase 8 - finalisation
 
-- [Repository](https://github.com/ridhimajb-ship-it/nexusai) prepared as a clean public snapshot using GitHub no-reply metadata. The development history remains local. Historical commit IDs in earlier notes refer to the private development timeline.
+- [Repository](https://github.com/ridhimajb-ship-it/nexusai) published as a clean public snapshot using GitHub no-reply metadata. The development history remains local. Historical commit IDs in earlier notes refer to the private development timeline.
 - [README](README.md) includes system and retrieval diagrams, real synthetic-workspace screenshots, setup, benchmark interpretation and limits. Placement materials include [61 technical questions and timed explanations](docs/FINAL_INTERVIEW_GUIDE.md), [three resume bullets](docs/RESUME.md) and a [two-minute demo](docs/DEMO_SCRIPT.md).
 - Rehearsed the documented Windows installation from a separate checkout. Created a new Python 3.11 environment, installed backend/test.lock, ran uv pip check, npm ci, installed the pinned PostgreSQL package and downloaded both pinned models. scripts/dev.ps1 -Check initialized fresh credentials and storage, verified migration 006 and returned HTTP 200 for both services. Restored the original installation with scripts/dev.ps1 and confirmed unchanged aggregate fingerprints on nine tables.
 - scripts/test_backend.ps1 passed 27 tests in 117.06 s. Windows denied one pytest cache rename in the disposable folder. Assertions were unaffected. npm run typecheck, lint and build passed. scripts/test_backend.ps1 -Browser passed three regular tests and the separate signed-expiry test. The full lifecycle used real isolated PostgreSQL, Qdrant, FastAPI, Edge, local models and production Next. Gemini and selected infrastructure failure cases were simulated. No live external generation.
 - scripts/verify_benchmark.py validated both the reference and browser JSON. Recall@3 was 96.6%, 89.8%, 97.7% and strict pass counts were 21, 18 and 26 in dense, hybrid and reranked order. No general answer-accuracy claim.
 - Audited history, tracked files, local logs, client assets and synthetic screenshots. Stored personal Git metadata stays out of the public tree. Automated pattern checks and OCR have limited coverage. Both npm audits returned zero. Both Python locks retain the Pillow advisory. See [deployment assessment](docs/DEPLOYMENT.md) for mitigation and the local-only hosting decision. No public service, paid resources or billing.
+- Public snapshot 511d886 was cloned anonymously and matched the tested Git tree. A signed-out browser session returned HTTP 200, decoded all three embedded README screenshots and rendered both Mermaid diagrams. The original local development repository has no publication remote to prevent accidental publication of private commit metadata. Use a fresh clone of the public repository for future public updates.
+- A two-minute silent captioned MP4 was produced locally from 15 synthetic browser captures. It is excluded from the public repository. The public demo script can be used to narrate a live walkthrough. Phase 8 concludes development.
