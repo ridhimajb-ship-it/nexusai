@@ -1,0 +1,16 @@
+fastapi>=0.115,<1
+uvicorn>=0.34,<1
+sqlalchemy[asyncio]>=2.0,<2.1
+asyncpg>=0.30,<1
+alembic>=1.15,<2
+PyJWT>=2.10,<3
+argon2-cffi>=23
+pydantic-settings>=2.8,<3
+email-validator>=2,<3
+qdrant-client>=1.14,<2
+sentence-transformers>=3.4,<6
+transformers>=5.25,<6
+pypdf>=7.2,<8
+python-multipart>=0.0.20
+langchain-text-splitters>=1,<2
+google-genai>=1.55,<3

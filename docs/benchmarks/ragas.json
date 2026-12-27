@@ -1,0 +1,950 @@
+{
+  "ragas": "0.4.4",
+  "run": "e909a547-b66b-45d4-aeed-28f256985813",
+  "summary": {
+    "vector": {
+      "n": 44,
+      "id_precision": 0.38636363636363635,
+      "id_recall": 0.9659090909090909,
+      "string_similarity": 0.18849680877653052
+    },
+    "hybrid": {
+      "n": 44,
+      "id_precision": 0.36363636363636365,
+      "id_recall": 0.8977272727272727,
+      "string_similarity": 0.1742304685202101
+    },
+    "hybrid_rerank": {
+      "n": 44,
+      "id_precision": 0.3939393939393939,
+      "id_recall": 0.9772727272727273,
+      "string_similarity": 0.2106003625931453
+    }
+  },
+  "results": [
+    {
+      "case_id": "Q01",
+      "strategy": "vector",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.18018018018018023
+    },
+    {
+      "case_id": "Q02",
+      "strategy": "vector",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.375
+    },
+    {
+      "case_id": "Q03",
+      "strategy": "vector",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.13207547169811318
+    },
+    {
+      "case_id": "Q04",
+      "strategy": "vector",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.19298245614035092
+    },
+    {
+      "case_id": "Q05",
+      "strategy": "vector",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.13740458015267176
+    },
+    {
+      "case_id": "Q06",
+      "strategy": "vector",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.14939024390243905
+    },
+    {
+      "case_id": "Q07",
+      "strategy": "vector",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.13414634146341464
+    },
+    {
+      "case_id": "Q08",
+      "strategy": "vector",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.14644351464435146
+    },
+    {
+      "case_id": "Q09",
+      "strategy": "vector",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.20833333333333337
+    },
+    {
+      "case_id": "Q10",
+      "strategy": "vector",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.25
+    },
+    {
+      "case_id": "Q11",
+      "strategy": "vector",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.282258064516129
+    },
+    {
+      "case_id": "Q12",
+      "strategy": "vector",
+      "id_precision": 0.0,
+      "id_recall": 0.0,
+      "string_similarity": 0.11497326203208558
+    },
+    {
+      "case_id": "Q13",
+      "strategy": "vector",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.2282608695652174
+    },
+    {
+      "case_id": "Q14",
+      "strategy": "vector",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.21568627450980393
+    },
+    {
+      "case_id": "Q15",
+      "strategy": "vector",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.18695652173913047
+    },
+    {
+      "case_id": "Q16",
+      "strategy": "vector",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.12468193384223913
+    },
+    {
+      "case_id": "Q17",
+      "strategy": "vector",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.25773195876288657
+    },
+    {
+      "case_id": "Q18",
+      "strategy": "vector",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.19148936170212771
+    },
+    {
+      "case_id": "Q19",
+      "strategy": "vector",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.2589285714285714
+    },
+    {
+      "case_id": "Q20",
+      "strategy": "vector",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.10817941952506593
+    },
+    {
+      "case_id": "Q21",
+      "strategy": "vector",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.12133891213389125
+    },
+    {
+      "case_id": "Q22",
+      "strategy": "vector",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.11141304347826086
+    },
+    {
+      "case_id": "Q23",
+      "strategy": "vector",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.11704834605597969
+    },
+    {
+      "case_id": "Q24",
+      "strategy": "vector",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.14840989399293292
+    },
+    {
+      "case_id": "Q25",
+      "strategy": "vector",
+      "id_precision": 0.6666666666666666,
+      "id_recall": 1.0,
+      "string_similarity": 0.12804878048780488
+    },
+    {
+      "case_id": "Q26",
+      "strategy": "vector",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 0.5,
+      "string_similarity": 0.0991253644314869
+    },
+    {
+      "case_id": "Q27",
+      "strategy": "vector",
+      "id_precision": 0.6666666666666666,
+      "id_recall": 1.0,
+      "string_similarity": 0.17712177121771222
+    },
+    {
+      "case_id": "Q28",
+      "strategy": "vector",
+      "id_precision": 0.6666666666666666,
+      "id_recall": 1.0,
+      "string_similarity": 0.19246861924686187
+    },
+    {
+      "case_id": "Q29",
+      "strategy": "vector",
+      "id_precision": 0.6666666666666666,
+      "id_recall": 1.0,
+      "string_similarity": 0.19801980198019797
+    },
+    {
+      "case_id": "Q30",
+      "strategy": "vector",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.12177121771217714
+    },
+    {
+      "case_id": "Q37",
+      "strategy": "vector",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.3303571428571429
+    },
+    {
+      "case_id": "Q38",
+      "strategy": "vector",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.13414634146341464
+    },
+    {
+      "case_id": "Q39",
+      "strategy": "vector",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.21978021978021978
+    },
+    {
+      "case_id": "Q40",
+      "strategy": "vector",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.4565217391304348
+    },
+    {
+      "case_id": "Q41",
+      "strategy": "vector",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.2282608695652174
+    },
+    {
+      "case_id": "Q42",
+      "strategy": "vector",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.16730038022813687
+    },
+    {
+      "case_id": "Q43",
+      "strategy": "vector",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.14644351464435146
+    },
+    {
+      "case_id": "Q44",
+      "strategy": "vector",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.17948717948717952
+    },
+    {
+      "case_id": "Q45",
+      "strategy": "vector",
+      "id_precision": 0.6666666666666666,
+      "id_recall": 1.0,
+      "string_similarity": 0.18951612903225812
+    },
+    {
+      "case_id": "Q46",
+      "strategy": "vector",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.10982658959537572
+    },
+    {
+      "case_id": "Q47",
+      "strategy": "vector",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.1512915129151291
+    },
+    {
+      "case_id": "Q48",
+      "strategy": "vector",
+      "id_precision": 0.6666666666666666,
+      "id_recall": 1.0,
+      "string_similarity": 0.22560975609756095
+    },
+    {
+      "case_id": "Q49",
+      "strategy": "vector",
+      "id_precision": 0.6666666666666666,
+      "id_recall": 1.0,
+      "string_similarity": 0.2426778242677824
+    },
+    {
+      "case_id": "Q50",
+      "strategy": "vector",
+      "id_precision": 0.6666666666666666,
+      "id_recall": 1.0,
+      "string_similarity": 0.22277227722772275
+    },
+    {
+      "case_id": "Q01",
+      "strategy": "hybrid",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.18018018018018023
+    },
+    {
+      "case_id": "Q02",
+      "strategy": "hybrid",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.375
+    },
+    {
+      "case_id": "Q03",
+      "strategy": "hybrid",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.13207547169811318
+    },
+    {
+      "case_id": "Q04",
+      "strategy": "hybrid",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.19298245614035092
+    },
+    {
+      "case_id": "Q05",
+      "strategy": "hybrid",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.13740458015267176
+    },
+    {
+      "case_id": "Q06",
+      "strategy": "hybrid",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.14939024390243905
+    },
+    {
+      "case_id": "Q07",
+      "strategy": "hybrid",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.13414634146341464
+    },
+    {
+      "case_id": "Q08",
+      "strategy": "hybrid",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.14644351464435146
+    },
+    {
+      "case_id": "Q09",
+      "strategy": "hybrid",
+      "id_precision": 0.0,
+      "id_recall": 0.0,
+      "string_similarity": 0.2016129032258065
+    },
+    {
+      "case_id": "Q10",
+      "strategy": "hybrid",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.25
+    },
+    {
+      "case_id": "Q11",
+      "strategy": "hybrid",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.282258064516129
+    },
+    {
+      "case_id": "Q12",
+      "strategy": "hybrid",
+      "id_precision": 0.0,
+      "id_recall": 0.0,
+      "string_similarity": 0.11497326203208558
+    },
+    {
+      "case_id": "Q13",
+      "strategy": "hybrid",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.2282608695652174
+    },
+    {
+      "case_id": "Q14",
+      "strategy": "hybrid",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.21568627450980393
+    },
+    {
+      "case_id": "Q15",
+      "strategy": "hybrid",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.14560439560439564
+    },
+    {
+      "case_id": "Q16",
+      "strategy": "hybrid",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.1297709923664122
+    },
+    {
+      "case_id": "Q17",
+      "strategy": "hybrid",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.1558441558441559
+    },
+    {
+      "case_id": "Q18",
+      "strategy": "hybrid",
+      "id_precision": 0.0,
+      "id_recall": 0.0,
+      "string_similarity": 0.19148936170212771
+    },
+    {
+      "case_id": "Q19",
+      "strategy": "hybrid",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.13120567375886527
+    },
+    {
+      "case_id": "Q20",
+      "strategy": "hybrid",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.10817941952506593
+    },
+    {
+      "case_id": "Q21",
+      "strategy": "hybrid",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.0821917808219178
+    },
+    {
+      "case_id": "Q22",
+      "strategy": "hybrid",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.11141304347826086
+    },
+    {
+      "case_id": "Q23",
+      "strategy": "hybrid",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.12727272727272732
+    },
+    {
+      "case_id": "Q24",
+      "strategy": "hybrid",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.11398963730569944
+    },
+    {
+      "case_id": "Q25",
+      "strategy": "hybrid",
+      "id_precision": 0.6666666666666666,
+      "id_recall": 1.0,
+      "string_similarity": 0.12804878048780488
+    },
+    {
+      "case_id": "Q26",
+      "strategy": "hybrid",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 0.5,
+      "string_similarity": 0.09620991253644318
+    },
+    {
+      "case_id": "Q27",
+      "strategy": "hybrid",
+      "id_precision": 0.6666666666666666,
+      "id_recall": 1.0,
+      "string_similarity": 0.17712177121771222
+    },
+    {
+      "case_id": "Q28",
+      "strategy": "hybrid",
+      "id_precision": 0.6666666666666666,
+      "id_recall": 1.0,
+      "string_similarity": 0.19246861924686187
+    },
+    {
+      "case_id": "Q29",
+      "strategy": "hybrid",
+      "id_precision": 0.6666666666666666,
+      "id_recall": 1.0,
+      "string_similarity": 0.19801980198019797
+    },
+    {
+      "case_id": "Q30",
+      "strategy": "hybrid",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.12177121771217714
+    },
+    {
+      "case_id": "Q37",
+      "strategy": "hybrid",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.10989010989010994
+    },
+    {
+      "case_id": "Q38",
+      "strategy": "hybrid",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.13414634146341464
+    },
+    {
+      "case_id": "Q39",
+      "strategy": "hybrid",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.21978021978021978
+    },
+    {
+      "case_id": "Q40",
+      "strategy": "hybrid",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.4565217391304348
+    },
+    {
+      "case_id": "Q41",
+      "strategy": "hybrid",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.2282608695652174
+    },
+    {
+      "case_id": "Q42",
+      "strategy": "hybrid",
+      "id_precision": 0.0,
+      "id_recall": 0.0,
+      "string_similarity": 0.09890109890109888
+    },
+    {
+      "case_id": "Q43",
+      "strategy": "hybrid",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.14644351464435146
+    },
+    {
+      "case_id": "Q44",
+      "strategy": "hybrid",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.17948717948717952
+    },
+    {
+      "case_id": "Q45",
+      "strategy": "hybrid",
+      "id_precision": 0.6666666666666666,
+      "id_recall": 1.0,
+      "string_similarity": 0.18951612903225812
+    },
+    {
+      "case_id": "Q46",
+      "strategy": "hybrid",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.10982658959537572
+    },
+    {
+      "case_id": "Q47",
+      "strategy": "hybrid",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.1512915129151291
+    },
+    {
+      "case_id": "Q48",
+      "strategy": "hybrid",
+      "id_precision": 0.6666666666666666,
+      "id_recall": 1.0,
+      "string_similarity": 0.22560975609756095
+    },
+    {
+      "case_id": "Q49",
+      "strategy": "hybrid",
+      "id_precision": 0.6666666666666666,
+      "id_recall": 1.0,
+      "string_similarity": 0.2426778242677824
+    },
+    {
+      "case_id": "Q50",
+      "strategy": "hybrid",
+      "id_precision": 0.6666666666666666,
+      "id_recall": 1.0,
+      "string_similarity": 0.22277227722772275
+    },
+    {
+      "case_id": "Q01",
+      "strategy": "hybrid_rerank",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.14022140221402213
+    },
+    {
+      "case_id": "Q02",
+      "strategy": "hybrid_rerank",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.16532258064516125
+    },
+    {
+      "case_id": "Q03",
+      "strategy": "hybrid_rerank",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.13207547169811318
+    },
+    {
+      "case_id": "Q04",
+      "strategy": "hybrid_rerank",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.19298245614035092
+    },
+    {
+      "case_id": "Q05",
+      "strategy": "hybrid_rerank",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.17712177121771222
+    },
+    {
+      "case_id": "Q06",
+      "strategy": "hybrid_rerank",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.14939024390243905
+    },
+    {
+      "case_id": "Q07",
+      "strategy": "hybrid_rerank",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.1282798833819242
+    },
+    {
+      "case_id": "Q08",
+      "strategy": "hybrid_rerank",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.14644351464435146
+    },
+    {
+      "case_id": "Q09",
+      "strategy": "hybrid_rerank",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.20833333333333337
+    },
+    {
+      "case_id": "Q10",
+      "strategy": "hybrid_rerank",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.21276595744680848
+    },
+    {
+      "case_id": "Q11",
+      "strategy": "hybrid_rerank",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.23404255319148937
+    },
+    {
+      "case_id": "Q12",
+      "strategy": "hybrid_rerank",
+      "id_precision": 0.0,
+      "id_recall": 0.0,
+      "string_similarity": 0.23529411764705888
+    },
+    {
+      "case_id": "Q13",
+      "strategy": "hybrid_rerank",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.2857142857142857
+    },
+    {
+      "case_id": "Q14",
+      "strategy": "hybrid_rerank",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.21276595744680848
+    },
+    {
+      "case_id": "Q15",
+      "strategy": "hybrid_rerank",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.19999999999999996
+    },
+    {
+      "case_id": "Q16",
+      "strategy": "hybrid_rerank",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.203125
+    },
+    {
+      "case_id": "Q17",
+      "strategy": "hybrid_rerank",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.25773195876288657
+    },
+    {
+      "case_id": "Q18",
+      "strategy": "hybrid_rerank",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.19148936170212771
+    },
+    {
+      "case_id": "Q19",
+      "strategy": "hybrid_rerank",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.2589285714285714
+    },
+    {
+      "case_id": "Q20",
+      "strategy": "hybrid_rerank",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.10817941952506593
+    },
+    {
+      "case_id": "Q21",
+      "strategy": "hybrid_rerank",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.12133891213389125
+    },
+    {
+      "case_id": "Q22",
+      "strategy": "hybrid_rerank",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.12962962962962965
+    },
+    {
+      "case_id": "Q23",
+      "strategy": "hybrid_rerank",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.2727272727272727
+    },
+    {
+      "case_id": "Q24",
+      "strategy": "hybrid_rerank",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.248
+    },
+    {
+      "case_id": "Q25",
+      "strategy": "hybrid_rerank",
+      "id_precision": 0.6666666666666666,
+      "id_recall": 1.0,
+      "string_similarity": 0.1402439024390244
+    },
+    {
+      "case_id": "Q26",
+      "strategy": "hybrid_rerank",
+      "id_precision": 0.6666666666666666,
+      "id_recall": 1.0,
+      "string_similarity": 0.08970976253298157
+    },
+    {
+      "case_id": "Q27",
+      "strategy": "hybrid_rerank",
+      "id_precision": 0.6666666666666666,
+      "id_recall": 1.0,
+      "string_similarity": 0.18081180811808117
+    },
+    {
+      "case_id": "Q28",
+      "strategy": "hybrid_rerank",
+      "id_precision": 0.6666666666666666,
+      "id_recall": 1.0,
+      "string_similarity": 0.19246861924686187
+    },
+    {
+      "case_id": "Q29",
+      "strategy": "hybrid_rerank",
+      "id_precision": 0.6666666666666666,
+      "id_recall": 1.0,
+      "string_similarity": 0.19801980198019797
+    },
+    {
+      "case_id": "Q30",
+      "strategy": "hybrid_rerank",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.12177121771217714
+    },
+    {
+      "case_id": "Q37",
+      "strategy": "hybrid_rerank",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.3303571428571429
+    },
+    {
+      "case_id": "Q38",
+      "strategy": "hybrid_rerank",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.18260869565217386
+    },
+    {
+      "case_id": "Q39",
+      "strategy": "hybrid_rerank",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.5660377358490566
+    },
+    {
+      "case_id": "Q40",
+      "strategy": "hybrid_rerank",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.4565217391304348
+    },
+    {
+      "case_id": "Q41",
+      "strategy": "hybrid_rerank",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.23404255319148937
+    },
+    {
+      "case_id": "Q42",
+      "strategy": "hybrid_rerank",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.17021276595744683
+    },
+    {
+      "case_id": "Q43",
+      "strategy": "hybrid_rerank",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.14644351464435146
+    },
+    {
+      "case_id": "Q44",
+      "strategy": "hybrid_rerank",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.11538461538461542
+    },
+    {
+      "case_id": "Q45",
+      "strategy": "hybrid_rerank",
+      "id_precision": 0.6666666666666666,
+      "id_recall": 1.0,
+      "string_similarity": 0.2540322580645161
+    },
+    {
+      "case_id": "Q46",
+      "strategy": "hybrid_rerank",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.29824561403508776
+    },
+    {
+      "case_id": "Q47",
+      "strategy": "hybrid_rerank",
+      "id_precision": 0.3333333333333333,
+      "id_recall": 1.0,
+      "string_similarity": 0.1512915129151291
+    },
+    {
+      "case_id": "Q48",
+      "strategy": "hybrid_rerank",
+      "id_precision": 0.6666666666666666,
+      "id_recall": 1.0,
+      "string_similarity": 0.24782608695652175
+    },
+    {
+      "case_id": "Q49",
+      "strategy": "hybrid_rerank",
+      "id_precision": 0.6666666666666666,
+      "id_recall": 1.0,
+      "string_similarity": 0.301255230125523
+    },
+    {
+      "case_id": "Q50",
+      "strategy": "hybrid_rerank",
+      "id_precision": 0.6666666666666666,
+      "id_recall": 1.0,
+      "string_similarity": 0.27722772277227725
+    }
+  ]
+}

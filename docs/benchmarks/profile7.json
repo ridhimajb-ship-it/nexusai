@@ -1,0 +1,231 @@
+{
+  "before": {
+    "encoder": 30481.8,
+    "encoder_repeat": 0.0,
+    "reranker": 196.39,
+    "reranker_repeat": 0.0,
+    "corpus_ms": [
+      1994.66,
+      1396.13,
+      1413.65
+    ],
+    "bm25_rebuild": 185.26,
+    "bm25_cached": 40.44,
+    "retrieval_ms": 44.367999999999995,
+    "rerank_ms": 131.91750000000002,
+    "generation_ms": 0.101,
+    "total_ms": 178.08350000000002,
+    "ranks": [
+      [
+        "refund-pro.txt",
+        "refund-basic.txt",
+        "travel.txt"
+      ],
+      [
+        "dispatch-returns.txt",
+        "dispatch.txt",
+        "refund-enterprise.txt"
+      ],
+      [
+        "travel.txt",
+        "refund-basic.txt",
+        "refund-pro.txt"
+      ],
+      [
+        "dispatch.txt",
+        "dispatch-returns.txt",
+        "learning.txt"
+      ],
+      [
+        "refund-basic.txt",
+        "refund-pro.txt",
+        "refund-enterprise.txt"
+      ],
+      [
+        "atlas.txt",
+        "atlas-delta.txt",
+        "orion.txt"
+      ],
+      [
+        "orion.txt",
+        "atlas.txt",
+        "orion-restore.txt"
+      ],
+      [
+        "delivery-express.txt",
+        "delivery.txt",
+        "shipping-note.txt"
+      ],
+      [
+        "visitor.txt",
+        "access-temp.txt",
+        "access.txt"
+      ],
+      [
+        "hotel.txt",
+        "orion-restore.txt",
+        "attack.txt"
+      ]
+    ],
+    "rss_bytes": 687239168,
+    "model_bytes": 226226875
+  },
+  "after": {
+    "encoder": 33982.49,
+    "encoder_repeat": 0.0,
+    "reranker": 314.75,
+    "reranker_repeat": 0.0,
+    "corpus_ms": [
+      1411.55,
+      931.2,
+      502.36
+    ],
+    "bm25_rebuild": 64.08,
+    "bm25_cached": 35.69,
+    "retrieval_ms": 27.0655,
+    "rerank_ms": 96.75,
+    "generation_ms": 0.079,
+    "total_ms": 124.847,
+    "ranks": [
+      [
+        "refund-pro.txt",
+        "refund-basic.txt",
+        "travel.txt"
+      ],
+      [
+        "dispatch-returns.txt",
+        "dispatch.txt",
+        "refund-enterprise.txt"
+      ],
+      [
+        "travel.txt",
+        "refund-basic.txt",
+        "refund-pro.txt"
+      ],
+      [
+        "dispatch.txt",
+        "dispatch-returns.txt",
+        "learning.txt"
+      ],
+      [
+        "refund-basic.txt",
+        "refund-pro.txt",
+        "refund-enterprise.txt"
+      ],
+      [
+        "atlas.txt",
+        "atlas-delta.txt",
+        "orion.txt"
+      ],
+      [
+        "orion.txt",
+        "atlas.txt",
+        "orion-restore.txt"
+      ],
+      [
+        "delivery-express.txt",
+        "delivery.txt",
+        "shipping-note.txt"
+      ],
+      [
+        "visitor.txt",
+        "access-temp.txt",
+        "access.txt"
+      ],
+      [
+        "hotel.txt",
+        "orion-restore.txt",
+        "attack.txt"
+      ]
+    ],
+    "rss_bytes": 830640128,
+    "model_bytes": 226226875
+  },
+  "paired": {
+    "encoder": 20421.02,
+    "encoder_repeat": 0.0,
+    "reranker": 197.45,
+    "reranker_repeat": 0.0,
+    "corpus_ms": [
+      992.34,
+      492.73,
+      573.42
+    ],
+    "bm25_rebuild": 49.04,
+    "bm25_cached": 29.17,
+    "retrieval_ms": 34.8845,
+    "rerank_ms": 114.743,
+    "generation_ms": 0.1055,
+    "total_ms": 160.061,
+    "ranks": [
+      [
+        "refund-pro.txt",
+        "refund-basic.txt",
+        "travel.txt"
+      ],
+      [
+        "dispatch-returns.txt",
+        "dispatch.txt",
+        "refund-enterprise.txt"
+      ],
+      [
+        "travel.txt",
+        "refund-basic.txt",
+        "refund-pro.txt"
+      ],
+      [
+        "dispatch.txt",
+        "dispatch-returns.txt",
+        "learning.txt"
+      ],
+      [
+        "refund-basic.txt",
+        "refund-pro.txt",
+        "refund-enterprise.txt"
+      ],
+      [
+        "atlas.txt",
+        "atlas-delta.txt",
+        "orion.txt"
+      ],
+      [
+        "orion.txt",
+        "atlas.txt",
+        "orion-restore.txt"
+      ],
+      [
+        "delivery-express.txt",
+        "delivery.txt",
+        "shipping-note.txt"
+      ],
+      [
+        "visitor.txt",
+        "access-temp.txt",
+        "access.txt"
+      ],
+      [
+        "hotel.txt",
+        "orion-restore.txt",
+        "attack.txt"
+      ]
+    ],
+    "rss_bytes": 827113472,
+    "model_bytes": 226226875,
+    "per_file": [
+      1357.27,
+      1059.49,
+      1013.2,
+      861.48,
+      869.52,
+      940.78
+    ],
+    "batched": [
+      365.99,
+      368.75,
+      376.77,
+      377.32,
+      355.4,
+      406.19
+    ]
+  }
+}
